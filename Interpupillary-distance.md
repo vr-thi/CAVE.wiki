@@ -6,7 +6,7 @@ When the user wears the shutter glasses they will open only for one eye everytim
 
 **How does this work in Unity?**
 
-![](https://github.com/thechosi/CAVE/blob/master/documentation/images/Interpupillary%20distance/Cameras.jpg)
+![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/Interpupillary%20distance/Cameras.jpg)
 
 We simply add two cameras to the scene with a short distance between each other. This distance equals the interpupillary distance. Like that we get two pictures out of the scene, which then can be projected for the correct eye.
 

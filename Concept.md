@@ -22,7 +22,7 @@ The slaves try to connect to the master. If they fail, they will try again until
 
 Here you can see what happens in every frame after the application start:
 
-![](https://github.com/thechosi/CAVE/blob/master/documentation/images/synchronization/0.jpg)
+![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/synchronization/0.jpg)
 
 At the very beginning of every frame the server sends all input values which are necessary for rendering the next frame to the clients. The clients wait until they have received the input values and then start to render. 
 
@@ -44,4 +44,4 @@ So everything which results of the rendering process like rigid body transformat
 
 In the next image you can see the class structure which manages the described synchronization:
 
-![](https://github.com/thechosi/CAVE/blob/master/documentation/images/synchronization/1.jpg)
+![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/synchronization/1.jpg)

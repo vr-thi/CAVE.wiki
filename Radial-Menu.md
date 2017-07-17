@@ -3,7 +3,7 @@ The Radial Menu is developed for the Flystick. You can interact with it in the G
 
 Here a screenshot:
 
-![](https://raw.githubusercontent.com/thechosi/CAVE/master/documentation/images/radialmenu/radial1.png)
+![](https://raw.githubusercontent.com/vr-thi/CAVE/master/documentation/images/radialmenu/radial1.png)
 
 # Menu Structure
 

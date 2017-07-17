@@ -1,43 +1,43 @@
 *General*
-"Our Team":https://github.com/thechosi/CAVE/wiki/Our-Team
-"Quick start":https://github.com/thechosi/CAVE/wiki/quickstart
-"The CAVE":https://github.com/thechosi/CAVE/wiki/CAVE
+"Our Team":https://github.com/vr-thi/CAVE/wiki/Our-Team
+"Quick start":https://github.com/vr-thi/CAVE/wiki/quickstart
+"The CAVE":https://github.com/vr-thi/CAVE/wiki/CAVE
 
-"*Synchronization*":https://github.com/thechosi/CAVE/wiki/Synchronization
-"Concept":https://github.com/thechosi/CAVE/wiki/Concept
-"Input":https://github.com/thechosi/CAVE/wiki/Input
-"Time":https://github.com/thechosi/CAVE/wiki/Time
-"Physics":https://github.com/thechosi/CAVE/wiki/Physics
-"Collision & Trigger":https://github.com/thechosi/CAVE/wiki/Collisions
-"Particles":https://github.com/thechosi/CAVE/wiki/Particles
-"GUI":https://github.com/thechosi/CAVE/wiki/GUI
-"Animations":https://github.com/thechosi/CAVE/wiki/Animations
+"*Synchronization*":https://github.com/vr-thi/CAVE/wiki/Synchronization
+"Concept":https://github.com/vr-thi/CAVE/wiki/Concept
+"Input":https://github.com/vr-thi/CAVE/wiki/Input
+"Time":https://github.com/vr-thi/CAVE/wiki/Time
+"Physics":https://github.com/vr-thi/CAVE/wiki/Physics
+"Collision & Trigger":https://github.com/vr-thi/CAVE/wiki/Collisions
+"Particles":https://github.com/vr-thi/CAVE/wiki/Particles
+"GUI":https://github.com/vr-thi/CAVE/wiki/GUI
+"Animations":https://github.com/vr-thi/CAVE/wiki/Animations
 
-"*ConfigTool*":https://github.com/thechosi/CAVE/wiki/ConfigTool
-"Import Config-File":https://github.com/thechosi/CAVE/wiki/ConfigTool#import-the-configuration-file-in-configtool
-"Add/remove Computers":https://github.com/thechosi/CAVE/wiki/ConfigTool#addremove-computers
-"Deploy/Update/Start project":https://github.com/thechosi/CAVE/wiki/ConfigTool#addremove-computers
+"*ConfigTool*":https://github.com/vr-thi/CAVE/wiki/ConfigTool
+"Import Config-File":https://github.com/vr-thi/CAVE/wiki/ConfigTool#import-the-configuration-file-in-configtool
+"Add/remove Computers":https://github.com/vr-thi/CAVE/wiki/ConfigTool#addremove-computers
+"Deploy/Update/Start project":https://github.com/vr-thi/CAVE/wiki/ConfigTool#addremove-computers
 
 *Configuration*
-"Deployment process":https://github.com/thechosi/CAVE/wiki/Deployment
-"The Configuration-File":https://github.com/thechosi/CAVE/wiki/The-Configuration-file
+"Deployment process":https://github.com/vr-thi/CAVE/wiki/Deployment
+"The Configuration-File":https://github.com/vr-thi/CAVE/wiki/The-Configuration-file
 
 *Projection*
-"Interpupillary distance":https://github.com/thechosi/CAVE/wiki/Interpupillary-distance
+"Interpupillary distance":https://github.com/vr-thi/CAVE/wiki/Interpupillary-distance
 
-"*Jenga VR in Unity*":https://github.com/thechosi/CAVE/wiki/Jenga
-"Sounds & Music":https://github.com/thechosi/CAVE/wiki/Jenga-music
-"Game-Logic":https://github.com/thechosi/CAVE/wiki/Game-Logic
-"Main Menu":https://github.com/thechosi/CAVE/wiki/Jenga-Menu
-"Radial Menu":https://github.com/thechosi/CAVE/wiki/Radial-Menu
-"Flystick":https://github.com/thechosi/CAVE/wiki/The-ART-Flystick3
-"Flystick Simulator":https://github.com/thechosi/CAVE/wiki/FlyStick-Simulator
-"Info-Screen":https://github.com/thechosi/CAVE/wiki/Info-Screen
+"*Jenga VR in Unity*":https://github.com/vr-thi/CAVE/wiki/Jenga
+"Sounds & Music":https://github.com/vr-thi/CAVE/wiki/Jenga-music
+"Game-Logic":https://github.com/vr-thi/CAVE/wiki/Game-Logic
+"Main Menu":https://github.com/vr-thi/CAVE/wiki/Jenga-Menu
+"Radial Menu":https://github.com/vr-thi/CAVE/wiki/Radial-Menu
+"Flystick":https://github.com/vr-thi/CAVE/wiki/The-ART-Flystick3
+"Flystick Simulator":https://github.com/vr-thi/CAVE/wiki/FlyStick-Simulator
+"Info-Screen":https://github.com/vr-thi/CAVE/wiki/Info-Screen
 
 *Driving Simulation*
-"Steering Wheel Integration":https://github.com/thechosi/CAVE/wiki/SteeringWheel
+"Steering Wheel Integration":https://github.com/vr-thi/CAVE/wiki/SteeringWheel
 
 *Source Collection*
-"Stereoscopy":https://github.com/thechosi/CAVE/wiki/Stereoscopy-links
-"Unity Cluster Package":https://github.com/thechosi/CAVE/wiki/Unity-Cluster-Package
-"Networking":https://github.com/thechosi/CAVE/wiki/Networking
+"Stereoscopy":https://github.com/vr-thi/CAVE/wiki/Stereoscopy-links
+"Unity Cluster Package":https://github.com/vr-thi/CAVE/wiki/Unity-Cluster-Package
+"Networking":https://github.com/vr-thi/CAVE/wiki/Networking

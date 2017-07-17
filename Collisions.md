@@ -28,7 +28,7 @@ Synchronized collision and trigger events are only processed for game objects wh
 
 Collisions are synchronized by the general EventSynchronizer.
 
-![](https://github.com/thechosi/CAVE/blob/master/documentation/images/synchronization/collision.gif)
+![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/synchronization/collision.gif)
 
 ### Package
 

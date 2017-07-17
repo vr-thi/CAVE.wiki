@@ -17,4 +17,4 @@ The structure is as follows
     * Two Projectors
     * Blending between top and bottom part of the screen
 
-![](https://raw.githubusercontent.com/thechosi/CAVE/master/documentation/images/home/cave1.png)
+![](https://raw.githubusercontent.com/vr-thi/CAVE/master/documentation/images/home/cave1.png)

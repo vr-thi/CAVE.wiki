@@ -4,15 +4,15 @@ Welcome to our Wiki for our Unity CAVE package!
 
 ## Short description
 
-We developed a Unity package for making Unity Projects work on a [CAVE](https://github.com/thechosi/CAVE/wiki/CAVE). To make migration as easy as possible we provide a bunch of tools like synchronization on a cluster, configuration, projection etc. out of the box. For getting started with our package read the [Quick start guide](https://github.com/thechosi/CAVE/wiki/quickstart). To get to know with the general procedure our package uses, read the [process](https://github.com/thechosi/CAVE/wiki/Concept#process) section
+We developed a Unity package for making Unity Projects work on a [CAVE](https://github.com/vr-thi/CAVE/wiki/CAVE). To make migration as easy as possible we provide a bunch of tools like synchronization on a cluster, configuration, projection etc. out of the box. For getting started with our package read the [Quick start guide](https://github.com/vr-thi/CAVE/wiki/quickstart). To get to know with the general procedure our package uses, read the [process](https://github.com/vr-thi/CAVE/wiki/Concept#process) section
 
 ## More detailed description
 
 For getting more information about a specific topic of our package you can find the documentation on multiple subpages:
 
-* [Synchronization](https://github.com/thechosi/CAVE/wiki/Synchronization)
-* [ConfigTool](https://github.com/thechosi/CAVE/wiki/ConfigTool)
-* [Jenga (example project)](https://github.com/thechosi/CAVE/wiki/Jenga)
+* [Synchronization](https://github.com/vr-thi/CAVE/wiki/Synchronization)
+* [ConfigTool](https://github.com/vr-thi/CAVE/wiki/ConfigTool)
+* [Jenga (example project)](https://github.com/vr-thi/CAVE/wiki/Jenga)
 
 ## About the project
 

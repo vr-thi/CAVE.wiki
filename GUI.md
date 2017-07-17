@@ -13,4 +13,4 @@ You don't need to adjust your code, just add a NetworkIdentity component to all 
 
 ## How it works
 
-GUI events are synchronized in the same way as [collision events](https://github.com/thechosi/CAVE/wiki/Collisions#how-it-works)
+GUI events are synchronized in the same way as [collision events](https://github.com/vr-thi/CAVE/wiki/Collisions#how-it-works)

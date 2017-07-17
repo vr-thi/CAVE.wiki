@@ -3,7 +3,7 @@
 The ART (Advanced Realtime Tracking) Flystick3 is a new lightweight wireless interaction device for VR applications. The Flystick3 is only supported by DTrack2. Flystick3 data can be received by trackd, VRPN, VR Juggler and most applications with direct interfaces.
 
 Here an Image:
-![](https://raw.githubusercontent.com/thechosi/CAVE/master/documentation/images/flystick/fly.jpg)
+![](https://raw.githubusercontent.com/vr-thi/CAVE/master/documentation/images/flystick/fly.jpg)
 
 # Buttons and their functions
 

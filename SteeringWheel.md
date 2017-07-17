@@ -1,6 +1,6 @@
 *Steering Wheel Integration*
 
-![](https://raw.githubusercontent.com/thechosi/CAVE/master/documentation/images/wheel/g29.png)
+![](https://raw.githubusercontent.com/vr-thi/CAVE/master/documentation/images/wheel/g29.png)
 
 ## Setup
 

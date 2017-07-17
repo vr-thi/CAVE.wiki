@@ -6,7 +6,7 @@ The menu is made of different UI-Buttons:
 3. Settings-Button
 4. Exit-Button
 
-![](https://raw.githubusercontent.com/thechosi/CAVE/master/documentation/images/mainmenu/mainmenu1.png)
+![](https://raw.githubusercontent.com/vr-thi/CAVE/master/documentation/images/mainmenu/mainmenu1.png)
 
 # How to interact with the Menu
 
