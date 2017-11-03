@@ -10,7 +10,7 @@ The deployment scripts can be used manually by running them with the correct par
 
 # How it works
 
-Since the possibilities in our CAVE (made by IMSYS) are very limited we had to rely on a relatively complicated method for the deployment to the CAVE-Clients: 
+Since the possibilities in our CAVE are limited we had to rely on a relatively complicated method for the deployment to the CAVE-Clients: 
 
 * Deploy: 
 1. Enter parameters
