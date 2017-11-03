@@ -56,7 +56,7 @@ Similar to particle animations our package also support basic synchronization of
 ## What does not work in general?
 
 * Switching between multiple scenes might not work. So far we only tested one scene applications.
-* The `Level of Detail` displayed might vary between the different screens. For instance, on the front screen a tree might be rendered with more detailed foliage than on the left/right screen.
+* The Level of Detail (LOD) displayed might vary between the different screens. For instance, on the front screen a tree might be rendered with more detailed foliage than on the left/right screen.
 * Never use FixedUpdate() as those are called by the non-deterministic Unity physics engine.
 
 Read the documentation of the above mentioned module to learn more about what our package does not support.
