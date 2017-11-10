@@ -1,5 +1,8 @@
 # Overview
 
+Synchronization classes are available with
+`using Cave;`
+
 ## Concept
 
 Synchronization is one of the major issues when you try to run a Unity project on a CAVE. To get an idea of how our Unity package tries to overcome those problems, we provide a detailed description of our synchronization concept.
