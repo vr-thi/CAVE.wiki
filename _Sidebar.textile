@@ -21,6 +21,7 @@
 *Configuration*
 "Deployment process":https://github.com/vr-thi/CAVE/wiki/Deployment
 "The Configuration-File":https://github.com/vr-thi/CAVE/wiki/The-Configuration-file
+"VRPN config":https://github.com/vr-thi/CAVE/wiki/vrpn
 
 *Projection*
 "Interpupillary distance":https://github.com/vr-thi/CAVE/wiki/Interpupillary-distance
