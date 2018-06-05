@@ -26,3 +26,12 @@ The screenplane position and scale depends on the origin of your CAVE. For examp
 The CAVE is 3 x 3 x 3m and when the tracking sends us (0,0,0) then we are in the middle of the cave, but on the ground. As scale we use then (3,3,3). For the wall in the front, you would have to move it 1.5 meters to the front and 1.5 meters higher to place the screenplane in unity just like the real plane of the CAVE. To achieve that we enter (0, 1.5, 1.5) as position and the asymmetric-frustum-script will do the rest for you. 
 
 Like that you can model more/less screens, or screens of different sizes.
+
+
+## Test client-server scenario on single computer
+* It's possible to use one computer for a distributed app with one master, one slave.
+* In node-config.xml configure the master with IP address "localhost". Additionally, add a slave with IP address 127.0.0.2.
+* Build the app.
+* The master is started with the Unity Editor's game mode.
+* The slave is started with the built exe-File. In the *_Data/StreamingAssets/node-config.xml of the slave the IP addresses must be exchanged (localhost <-> 127.0.0.2).
+  
