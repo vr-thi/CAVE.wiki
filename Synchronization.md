@@ -7,6 +7,8 @@ Synchronization classes are available with
 
 Synchronization is one of the major issues when you try to run a Unity project on a CAVE. To get an idea of how our Unity package tries to overcome those problems, we provide a detailed description of our synchronization concept.
 
+The transforms of `GameObject`s may automatically be synchronized by adding a `Network Identity` component to them.
+
 [**More...**](https://github.com/vr-thi/CAVE/wiki/Concept)
 
 
