@@ -30,8 +30,8 @@ Like that you can model more/less screens, or screens of different sizes.
 
 ## Test client-server scenario on single computer
 * It's possible to use one computer for a distributed app with one master, one slave.
-* In `node-config-local.xml` configure the master with IP address "localhost". Additionally, add a slave with IP address 127.0.0.2.
+* In `node-config.xml` configure the master with IP address "localhost". Additionally, add a slave with IP address 127.0.0.2.
 * Build the app.
 * The master is started with the Unity Editor's game mode.
-* The slave is started with the built exe-file. In the *_Data/StreamingAssets/node-config.xml of the slave the IP addresses must be exchanged (localhost <-> 127.0.0.2).
+* The slave is started with the built exe-file. In the `*_Data/StreamingAssets/node-config.xml` of the slave the IP addresses must be exchanged (localhost <-> 127.0.0.2).
   
