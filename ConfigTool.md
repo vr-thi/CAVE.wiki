@@ -42,7 +42,7 @@ A detailed view can be found here: https://github.com/vr-thi/CAVE/wiki/The-Confi
 
 
 
-# Add/remove Computers
+# Add/remove computer
 
 Under the **Computers** list you will see two buttons to add or remove computers to the configuration file.
 
