@@ -75,4 +75,26 @@ You can also deploy, update or start the project over this tool. You can use the
 
 If you click on one of these buttons, then a new window appears. You can see the output of your executed batch file (`DeployProject.bat`/`StartProject.bat`).
 
-![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct6.png)
+![Deploy/Update window](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct6.png)
+
+
+
+# Settings
+
+In this menu you have two options:
+
+![Menu Settings](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct8.png)
+
+
+## Path to VRPN-Server
+If you use **VRPN-Server** you can set here the path to this server (default path is `..\VRPN_Server\vrpn_server.exe`).
+Depending on whether path is selected or not and whether the server is running or not, you can see corresponding state:
+* ![VRPN-Server stopped and bad path](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct8_1.png)
+* ![VRPN-Server stopped and correct path](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct8_2.png)
+* ![VRPN-Server is running](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct8_3.png)
+
+## Autostart on the master computer
+With this option you can decide whether you will start the Unity project on master computer automaticlly or not.
+Sometimes you need test your project and you need Unity-debag-window. In this case you should start Unity editor on the master with you project and then start the project with Unity-play-button. In ConfigTool you should deactivate this option and start all slave-machines with Start-button.
+
+If this option is activated you can see corespondin state in status bar: ![Autostart state](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct8_4.png)
