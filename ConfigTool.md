@@ -42,7 +42,7 @@ Important: You have to change also the Network Folder to the new Slave-path in `
 
 Under the Computer List you will see two buttons to add or remove computers to the Configuration file.
 
-![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct6.png)
+![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct3.png)
 
 The "+"-Button is to add further computers to the list. These computers are Slave Machines. 
 The "-"-Button is to remove computers in the list. A MessageBox will appear to prevent a misclick here. Also you can only remove the Slave-Machines, because we need always a Master Machine.
@@ -53,7 +53,7 @@ After you open the Project you can see on the left side all computers. If you ch
 
 With "Save Configuration" you will save the Configuration.
 
-![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct3.png)
+![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct4.png)
 
 # Deploy/Update/Start the Project
 
@@ -63,8 +63,8 @@ You can also deploy, update or start the project over this tool. You can use the
 * Update: This option is to update a project. If you still work on this. It saves many times.
 * Start: The project will start.
 
-![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct4.png)
+![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct5.png)
 
 If you click on one of these buttons, then a new window appears. If you see green Text, it works all fine, if you see red Text you have an error. 
 
-![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct5.png)
+![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct6.png)
