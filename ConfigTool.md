@@ -98,3 +98,25 @@ With this option you can decide whether you will start the Unity project on mast
 Sometimes you need test your project and you need Unity-debag-window. In this case you should start Unity editor on the master with you project and then start the project with Unity-play-button. In ConfigTool you should deactivate this option and start all slave-machines with Start-button.
 
 If this option is activated you can see coresponding state in the state bar: ![Autostart state](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct8_4.png)
+
+
+# User's scripts
+This option is active if in the ConfigTool-folder the `user_scripts`-folder exist and some scripts inside this folder are available.
+In this folder you can define your own scripts to extend functionality of this tool. Every script will be start with two arguments inclusive quotation marks:
+1. full path of project directory - **`%1`**
+2. name of project - **`%2`**
+
+![Menu User's Scripts](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct9.png)
+
+Default is availble `KillUnityOnClients.bat` script:
+```
+@echo off
+set PRJ_PATH=%1
+set PRJ_NAME=%2
+set USER=user_name
+set PSWD=password
+
+if [%PRJ_PATH%] NEQ [] (
+	for /l %%x in (1, 1, 8) do taskkill /S \\ic-%%x /U %USER% /P %PSWD% /IM %PRJ_NAME%.exe /T /F
+)
+```
