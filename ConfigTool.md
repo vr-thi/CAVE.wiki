@@ -6,21 +6,21 @@ The Tool was programmed in VB.Net and is only useable under Windows.
 
 # Before the beginning
 
-It is very important to have the ConfigTool in the same Folder which includes `config.xml`, `Master_StartUnity.bat` and `ProjektVerteilen.bat`. These Batch Files copies the Project Files to the several Slave-Computers.
+It is very important to have the ConfigTool in the same Folder which includes, `StartProject.bat` and `DeployProject.bat`. These batch files copies the project files to the several slave-computers.
 
-Also the Project Main-Folder have to use the same name as the .exe File which is included (e.g. The Foldername is "Test" and includes `Test.exe` and "Test_Data"-Folder).
+Also the project main-folder have to use the same name as the .exe file which is included (e.g. the folder's name is "Test" and includes `Test.exe` and "Test_Data"-folder).
 
 # Start the Tool
 
-To start the ConfigTool you have to open the .exe-File in the ConfigTool-Folder.
+To start the ConfigTool you have to open the .exe-File in the ConfigTool-folder.
 
-The you will find the general Configuration Overview.
+The you will find the general configuration overview.
 
 ![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct1.png)
 
 # Import the Configuration-File in ConfigTool
 
-To import the Configuration-File you have too choose "File" and "Open". Now you can choose the Main-Folder of the Project. The Tool will find the ConfigTool automatically.
+To import the configuration-file you have too choose "File" and "Open". Now you can choose the main-folder of the project. The tool will find the ConfigTool automatically.
 
 ![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct2.png)
 
@@ -40,7 +40,7 @@ Important: You have to change also the Network Folder to the new Slave-path in `
 
 # Add/remove Computers
 
-Under the Computer List you will see two buttons to add or remove computers to the Configuration file.
+Under the Computer List you will see two buttons to add or remove computers to the configuration file.
 
 ![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct3.png)
 
@@ -51,7 +51,8 @@ The "-"-Button is to remove computers in the list. A MessageBox will appear to p
 
 After you open the Project you can see on the left side all computers. If you choose one of them, then you can configure it. 
 
-With "Save Configuration" you will save the Configuration.
+With "Save Configuration"/"Save Configuration As..." you will save the current configuration file with current/new configuration's name.
+With "Delete Configuration" you will delete current configuration file.
 
 ![](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct4.png)
 
