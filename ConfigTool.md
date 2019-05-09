@@ -97,4 +97,4 @@ Depending on whether path is selected or not and whether the server is running o
 With this option you can decide whether you will start the Unity project on master computer automaticlly or not.
 Sometimes you need test your project and you need Unity-debag-window. In this case you should start Unity editor on the master with you project and then start the project with Unity-play-button. In ConfigTool you should deactivate this option and start all slave-machines with Start-button.
 
-If this option is activated you can see corespondin state in status bar: ![Autostart state](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct8_4.png)
+If this option is activated you can see coresponding state in the state bar: ![Autostart state](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct8_4.png)
