@@ -109,7 +109,7 @@ In this folder you can define your own scripts to extend functionality of this t
 ![Menu User's Scripts](https://github.com/vr-thi/CAVE/blob/master/documentation/images/configtool/ct9.png)
 
 Default is availble `KillUnityOnClients.bat` script:
-```
+```batch
 @echo off
 setlocal
 set PRJ_PATH=%1
